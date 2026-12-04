@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+}
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eef3ff;
+  padding: 20px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.auth-card h2 {
+  text-align: center;
+  color: #2874d0;
+  font-size: 22px;
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+  margin: 0 0 24px;
+}
+
+.auth-card label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 14px 0 6px;
+}
+
+.role-options {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.role-options button {
+  flex: 1;
+  padding: 10px 4px;
+  background: white;
+  border: 1px solid #d6dce5;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.role-options button.active {
+  background: #2874d0;
+  color: white;
+  border-color: #2874d0;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d6dce5;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.auth-card input:focus {
+  border-color: #2874d0;
+}
+
+/* Hai cột: Số điện thoại + Email */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.form-row > div {
+  min-width: 0;
+}
+
+.submit-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 13px;
+  background: #2874d0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #1d5fae;
+}
+
+.forgot-password {
+  text-align: left;
+  margin-top: 12px;
+}
+
+.forgot-password button,
+.switch-page button {
+  background: none;
+  border: none;
+  color: #2874d0;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.switch-page {
+  text-align: center;
+  font-size: 13px;
+  color: #777;
+  margin-top: 20px;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 24px 20px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
