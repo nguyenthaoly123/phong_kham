@@ -1,0 +1,526 @@
+* {
+  box-sizing: border-box;
+}
+
+.booking-page {
+  min-height: 100vh;
+  background: #f3f6fc;
+  color: #26354a;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+.booking-header {
+  height: 62px;
+  padding: 0 32px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5eaf2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.clinic-logo {
+  color: #2672ce;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.booking-nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-link {
+  border: none;
+  background: transparent;
+  color: #5c6879;
+  cursor: pointer;
+  font-size: 13px;
+  padding: 8px 0;
+}
+
+.nav-link.active {
+  color: #2672ce;
+  font-weight: 600;
+}
+
+.patient-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #e3efff;
+  color: #2672ce;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.booking-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 28px 24px 50px;
+}
+
+.page-heading {
+  margin-bottom: 22px;
+}
+
+.page-heading h1 {
+  margin: 0 0 8px;
+  font-size: 25px;
+  color: #24344a;
+}
+
+.page-heading p {
+  margin: 0;
+  color: #788598;
+  font-size: 14px;
+}
+
+.search-box {
+  display: grid;
+  grid-template-columns: 1.1fr 1.2fr 1fr auto;
+  gap: 16px;
+  align-items: end;
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 14px;
+  padding: 22px;
+  margin-bottom: 24px;
+}
+
+.search-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.search-field label,
+.form-field label {
+  font-weight: 600;
+  font-size: 13px;
+  color: #34445b;
+}
+
+.search-field input,
+.search-field select,
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  border: 1px solid #dce3ed;
+  border-radius: 8px;
+  padding: 12px;
+  background: #ffffff;
+  color: #34445b;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.search-field input:focus,
+.search-field select:focus,
+.form-field input:focus,
+.form-field textarea:focus {
+  border-color: #2672ce;
+  box-shadow: 0 0 0 3px rgba(38, 114, 206, 0.1);
+}
+
+.primary-button {
+  border: none;
+  border-radius: 8px;
+  background: #2672ce;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.primary-button:hover {
+  background: #1d5fb2;
+}
+
+.search-button {
+  height: 42px;
+  white-space: nowrap;
+}
+
+.result-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #6d7b8e;
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+.sort-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sort-control select {
+  border: none;
+  background: transparent;
+  color: #34445b;
+  font-size: 13px;
+  cursor: pointer;
+  outline: none;
+}
+
+.doctor-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.doctor-card {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr auto;
+  gap: 20px;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 14px;
+  padding: 22px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.doctor-card:hover {
+  box-shadow: 0 5px 18px rgba(37, 66, 105, 0.07);
+  transform: translateY(-1px);
+}
+
+.doctor-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.doctor-avatar {
+  width: 54px;
+  height: 54px;
+  min-width: 54px;
+  border-radius: 50%;
+  background: #e3efff;
+  color: #2672ce;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.doctor-details h2 {
+  margin: 0 0 7px;
+  font-size: 15px;
+  color: #26354a;
+}
+
+.doctor-details p {
+  margin: 0 0 8px;
+  color: #7b8798;
+  font-size: 12px;
+}
+
+.doctor-details strong {
+  color: #2672ce;
+  font-size: 14px;
+}
+
+.doctor-schedule {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.schedule-label {
+  font-size: 12px;
+  color: #6d7b8e;
+  font-weight: 600;
+}
+
+.time-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.time-button {
+  border: 1px solid #d7e2f0;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #2672ce;
+  padding: 9px 13px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.time-button:hover {
+  background: #2672ce;
+  color: #ffffff;
+  border-color: #2672ce;
+}
+
+.doctor-book-button {
+  white-space: nowrap;
+}
+
+.empty-result {
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 14px;
+  padding: 40px;
+  text-align: center;
+}
+
+.empty-result h3 {
+  margin: 0 0 10px;
+}
+
+.empty-result p {
+  color: #788598;
+  margin: 0;
+}
+
+/* Trang xác nhận đặt lịch */
+
+.back-button {
+  border: none;
+  background: transparent;
+  color: #2672ce;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 16px;
+}
+
+.confirm-layout {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.selected-doctor-card,
+.patient-form-card {
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 14px;
+  padding: 24px;
+}
+
+.selected-doctor-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.doctor-avatar.large {
+  width: 64px;
+  height: 64px;
+  min-width: 64px;
+  font-size: 16px;
+}
+
+.selected-doctor-info h2 {
+  font-size: 17px;
+  margin: 0 0 8px;
+}
+
+.selected-doctor-info p {
+  margin: 0 0 8px;
+  color: #788598;
+  font-size: 13px;
+}
+
+.selected-doctor-info strong {
+  color: #2672ce;
+  font-size: 15px;
+}
+
+.selected-appointment {
+  padding-top: 20px;
+}
+
+.selected-appointment h3 {
+  font-size: 16px;
+  margin: 0 0 18px;
+}
+
+.appointment-detail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.appointment-detail span {
+  color: #788598;
+  font-size: 13px;
+}
+
+.appointment-detail strong {
+  color: #34445b;
+  font-size: 13px;
+  text-align: right;
+}
+
+.appointment-detail.total-price strong {
+  color: #2672ce;
+  font-size: 16px;
+}
+
+.booking-note {
+  background: #f1f6ff;
+  color: #52739e;
+  border-radius: 8px;
+  padding: 13px;
+  margin-top: 20px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.patient-form-card h2 {
+  font-size: 18px;
+  margin: 0 0 22px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 18px;
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.booking-warning {
+  background: #fff6e5;
+  color: #95681c;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 12px;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.submit-booking-button {
+  width: 100%;
+  padding: 14px;
+}
+
+.form-footer {
+  color: #8994a4;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+  margin: 14px 0 0;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .search-box {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .doctor-card {
+    grid-template-columns: 1fr auto;
+  }
+
+  .doctor-schedule {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .doctor-book-button {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .confirm-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .booking-header {
+    padding: 0 16px;
+  }
+
+  .clinic-logo {
+    font-size: 15px;
+  }
+
+  .booking-nav {
+    gap: 10px;
+  }
+
+  .nav-link {
+    font-size: 11px;
+  }
+
+  .booking-container {
+    padding: 22px 14px 35px;
+  }
+
+  .page-heading h1 {
+    font-size: 21px;
+  }
+
+  .search-box {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .result-toolbar {
+    align-items: flex-start;
+    gap: 12px;
+    flex-direction: column;
+  }
+
+  .doctor-card {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .doctor-book-button {
+    grid-column: auto;
+    grid-row: auto;
+    width: 100%;
+  }
+
+  .doctor-schedule {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .selected-doctor-card,
+  .patient-form-card {
+    padding: 18px;
+  }
+}
+
+/* Thông báo đặt lịch tái khám */
+.followup-notice {
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #edf3fc;
+  color: #2467bd;
+  font-size: 14px;
+  line-height: 1.5;
+}
