@@ -1,0 +1,498 @@
+.doc-page {
+  min-height: 100vh;
+  background: #f3f6fc;
+  color: #26354a;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+.doc-header {
+  height: 62px;
+  padding: 0 32px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5eaf2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.doc-logo {
+  color: #2672ce;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.doc-nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.doc-nav-link {
+  border: none;
+  background: transparent;
+  color: #5c6879;
+  cursor: pointer;
+  font-size: 13px;
+  padding: 8px 0;
+}
+
+.doc-nav-link.active {
+  color: #2672ce;
+  font-weight: 600;
+}
+
+.doc-nav-link:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.doc-avatar {
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  border-radius: 50%;
+  background: #e3efff;
+  color: #2672ce;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.doc-avatar.large {
+  width: 54px;
+  height: 54px;
+  min-width: 54px;
+  font-size: 15px;
+}
+
+.doc-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 28px 24px 50px;
+}
+
+.doc-heading {
+  margin-bottom: 22px;
+}
+
+.doc-heading h1 {
+  margin: 0 0 8px;
+  font-size: 25px;
+  color: #24344a;
+}
+
+.doc-heading p {
+  margin: 0;
+  color: #788598;
+  font-size: 14px;
+}
+
+.doc-back-button {
+  border: none;
+  background: transparent;
+  color: #2672ce;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 16px;
+}
+
+.doc-muted {
+  color: #788598;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Thẻ nội dung */
+
+.doc-card {
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 14px;
+  padding: 22px;
+  margin-bottom: 20px;
+}
+
+.doc-card h2 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+/* Bảng */
+
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8px 0 16px;
+}
+
+.doc-table th,
+.doc-table td {
+  padding: 11px 10px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 13px;
+}
+
+.doc-table th {
+  color: #6d7b8e;
+  font-weight: 600;
+  background: #f7f9fd;
+}
+
+/* Trạng thái */
+
+.doc-tag {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  background: #edf3fc;
+  color: #2467bd;
+}
+
+.doc-tag.DangKham,
+.doc-tag.ChoKetQua {
+  background: #fff6e5;
+  color: #95681c;
+}
+
+.doc-tag.HoanThanh,
+.doc-tag.DaHoanThanh {
+  background: #e4f6ea;
+  color: #2a7a45;
+}
+
+.doc-tag.CanDoiLich {
+  background: #fdeaea;
+  color: #b43c3c;
+}
+
+/* Nút */
+
+.doc-primary-button,
+.doc-secondary-button {
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 11px 18px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+.doc-primary-button {
+  border: none;
+  background: #2672ce;
+  color: #ffffff;
+}
+
+.doc-primary-button:hover {
+  background: #1d5fb2;
+}
+
+.doc-secondary-button {
+  border: 1px solid #2672ce;
+  background: #ffffff;
+  color: #2672ce;
+}
+
+.doc-secondary-button:hover {
+  background: #edf3fc;
+}
+
+/* Form */
+
+.doc-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 16px;
+}
+
+.doc-form-field.grow {
+  flex: 1;
+  min-width: 200px;
+}
+
+.doc-form-field label {
+  font-weight: 600;
+  font-size: 13px;
+  color: #34445b;
+}
+
+.doc-form-field input,
+.doc-form-field select,
+.doc-form-field textarea,
+.doc-table input {
+  width: 100%;
+  border: 1px solid #dce3ed;
+  border-radius: 8px;
+  padding: 12px;
+  background: #ffffff;
+  color: #34445b;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.doc-form-field input:focus,
+.doc-form-field select:focus,
+.doc-form-field textarea:focus,
+.doc-table input:focus {
+  border-color: #2672ce;
+  box-shadow: 0 0 0 3px rgba(38, 114, 206, 0.1);
+}
+
+.doc-form-field input:disabled,
+.doc-form-field textarea:disabled {
+  background: #f1f4f8;
+  color: #8994a4;
+}
+
+.doc-form-field textarea {
+  resize: vertical;
+}
+
+.doc-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.doc-row .doc-form-field {
+  margin-bottom: 0;
+}
+
+.doc-row.tight {
+  margin-bottom: 0;
+  gap: 8px;
+  align-items: center;
+}
+
+.doc-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.doc-grid-4 {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 14px;
+}
+
+.doc-busy-list {
+  margin: 14px 0 0;
+  padding-left: 20px;
+  color: #52739e;
+  line-height: 1.8;
+}
+
+/* Danh sách chờ */
+
+.doc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.doc-patient-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 14px;
+  padding: 20px 22px;
+  transition: box-shadow 0.2s;
+}
+
+.doc-patient-card:hover {
+  box-shadow: 0 5px 18px rgba(37, 66, 105, 0.07);
+}
+
+.doc-patient-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.doc-patient-info h2 {
+  margin: 0 0 7px;
+  font-size: 15px;
+}
+
+.doc-patient-info p {
+  margin: 0 0 8px;
+  color: #7b8798;
+  font-size: 12px;
+}
+
+.doc-reason {
+  color: #2672ce;
+  font-size: 13px;
+}
+
+.doc-empty {
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 14px;
+  padding: 40px;
+  text-align: center;
+}
+
+.doc-empty h3 {
+  margin: 0 0 10px;
+}
+
+.doc-empty p {
+  margin: 0;
+  color: #788598;
+}
+
+/* Khám bệnh */
+
+.doc-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.doc-tab {
+  border: 1px solid #dce3ed;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #5c6879;
+  font-size: 13px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.doc-tab.active {
+  background: #2672ce;
+  border-color: #2672ce;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.doc-notice {
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #edf3fc;
+  color: #2467bd;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.doc-detail-box {
+  background: #f7f9fd;
+  border: 1px solid #e5eaf2;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin: 12px 0 16px;
+  line-height: 1.6;
+}
+
+.doc-detail-box p {
+  margin: 0 0 8px;
+}
+
+.doc-drug-item {
+  padding: 11px 14px;
+  border: 1px solid #dce3ed;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.doc-drug-item:hover {
+  background: #f1f6ff;
+}
+
+.doc-drug-item.picked {
+  border-color: #2672ce;
+  background: #e3efff;
+  font-weight: 600;
+}
+
+.doc-error {
+  color: #b43c3c;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.doc-ok {
+  color: #2a7a45;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.doc-print-area {
+  border: 1px dashed #c3cedd;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin: 20px 0;
+}
+
+.doc-print-area h2 {
+  text-align: center;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .doc-grid-4 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .doc-header {
+    padding: 0 16px;
+  }
+
+  .doc-logo {
+    font-size: 15px;
+  }
+
+  .doc-nav {
+    gap: 10px;
+  }
+
+  .doc-nav-link {
+    font-size: 11px;
+  }
+
+  .doc-container {
+    padding: 22px 14px 35px;
+  }
+
+  .doc-heading h1 {
+    font-size: 21px;
+  }
+
+  .doc-card {
+    padding: 16px;
+    overflow-x: auto;
+  }
+
+  .doc-grid-3,
+  .doc-grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .doc-patient-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
