@@ -3,6 +3,8 @@ import "./App.css";
 import BookAppointment from "./patient/BookAppointment";
 import Appointments from "./patient/Appointments";
 import History from "./patient/History";
+import Doctor from "./doctor/Doctor";
+import Admin from "./admin/Admin";
 
 const ROLES = ["Bệnh nhân", "Bác sĩ", "Quản trị"];
 
@@ -89,27 +91,14 @@ function App() {
     );
   }
 
-  // Bác sĩ / Quản trị (chưa làm giao diện)
-  if (loggedInRole) {
-    return (
-      <div className="auth-container">
-        <div className="auth-card">
-          <h2>Phòng khám An Tâm</h2>
+  // Bác sĩ đăng nhập
+  if (loggedInRole === "Bác sĩ") {
+    return <Doctor onLogout={() => setLoggedInRole(null)} />;
+  }
 
-          <p className="subtitle">
-            Giao diện {loggedInRole} đang được phát triển
-          </p>
-
-          <button
-            type="button"
-            className="submit-btn"
-            onClick={() => setLoggedInRole(null)}
-          >
-            Đăng xuất
-          </button>
-        </div>
-      </div>
-    );
+  // Quản trị viên đăng nhập
+  if (loggedInRole === "Quản trị") {
+    return <Admin onLogout={() => setLoggedInRole(null)} />;
   }
 
   // Đăng ký (chỉ dành cho bệnh nhân)
